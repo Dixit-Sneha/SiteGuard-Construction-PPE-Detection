@@ -1,7 +1,6 @@
 from __future__ import annotations
 
 from datetime import datetime
-from typing import Optional
 
 from pydantic import BaseModel
 
@@ -12,6 +11,6 @@ class AlertLogResponse(BaseModel):
     handler_type: str
     sent_at: datetime
     success: bool
-    error_msg: Optional[str]
+    error_msg: str | None
 
     model_config = {"from_attributes": True}

@@ -1,6 +1,6 @@
 # GitHub Repository Metadata & Visual Presentation Guide
 
-Use these verified details to configure the **About** panel, topics, social preview, and README screenshots for `https://github.com/Dixit-Sneha/Construction-PPE-Detection`.
+Use these verified details to configure the **About** panel, topics, social preview, and README screenshots for `https://github.com/Dixit-Sneha/SiteGuard-Construction-PPE-Detection`.
 
 ---
 

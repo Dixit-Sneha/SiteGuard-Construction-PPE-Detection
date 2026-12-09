@@ -120,7 +120,7 @@ Additive, non-destructive column extensions to `cameras` (applied via `_add_miss
 
 ## 9. Configuration & Resource Limits
 
-Configured cleanly in `.env` / [app/core/config.py](file:///c:/Users/tarun.dixit/Downloads/Construction-PPE-Detection/app/core/config.py):
+Configured cleanly in `.env` / [app/core/config.py](../app/core/config.py):
 
 - `CAMERA_CREDENTIALS_KEY`: Secret key for encrypting stored camera credentials (required in `prod`/`staging`).
 - `MAX_ACTIVE_CAMERAS` (`4`), `MAX_INFERENCE_WORKERS` (`1`), `CAMERA_MAX_FPS` (`10.0`), `STREAM_MAX_FPS` (`25.0`)

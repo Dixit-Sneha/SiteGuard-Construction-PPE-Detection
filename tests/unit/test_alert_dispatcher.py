@@ -1,7 +1,5 @@
 from __future__ import annotations
 
-import pytest
-
 from app.alerts.base import AlertHandler
 from app.alerts.dispatcher import AlertDispatcher
 from app.core.violation_checker import ViolationEvent

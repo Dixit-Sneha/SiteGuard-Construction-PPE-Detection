@@ -1,6 +1,6 @@
 from __future__ import annotations
 
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 
 import httpx
 
@@ -24,7 +24,7 @@ class WebhookHandler(AlertHandler):
             "violation_type": violation.violation_type,
             "severity": violation.severity,
             "confidence": round(violation.confidence, 4),
-            "timestamp": datetime.now(timezone.utc).isoformat(),
+            "timestamp": datetime.now(UTC).isoformat(),
             "frame_path": violation.frame_path,
             "track_id": violation.track_id,
             "details": violation.details,

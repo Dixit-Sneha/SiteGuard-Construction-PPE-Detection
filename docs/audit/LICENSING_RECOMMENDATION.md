@@ -47,7 +47,7 @@ We recommend **Option B (Scoped Split Licensing + Explicit `AGPL-3.0` Runtime Di
 
 ### Proposed Tier-2 Changes (NOT YET EXECUTED)
 1. Preserve the upstream MIT text inside `THIRD_PARTY_NOTICES.md` (alongside dependency licenses and `Visuals/` / `Model/ppe.pt` notes).
-2. Update root [LICENSE](file:///c:/Users/tarun.dixit/Downloads/Construction-PPE-Detection/LICENSE) with the selected scope (`Copyright (c) 2026 <Author Name>` + component scope + third-party dependency notice).
-3. Update [README.md](file:///c:/Users/tarun.dixit/Downloads/Construction-PPE-Detection/README.md) with the finalized License & Provenance section (Phase 10) and archive/consolidate redundant phase reports (`REPOSITORY_CLEANUP_REPORT.md`, `MULTI_CAMERA_IMPLEMENTATION_REPORT.md`, `CAPSTONE_ARCHITECTURE_AND_METHODOLOGY.md`) cleanly (Phase 9).
+2. Update root [LICENSE](../../LICENSE) with the selected scope (`Copyright (c) 2026 <Author Name>` + component scope + third-party dependency notice).
+3. Update [README.md](../../README.md) with the finalized License & Provenance section (Phase 10) and archive/consolidate redundant phase reports (`REPOSITORY_CLEANUP_REPORT.md`, `MULTI_CAMERA_IMPLEMENTATION_REPORT.md`, `CAPSTONE_ARCHITECTURE_AND_METHODOLOGY.md`) cleanly (Phase 9).
 
 **Please confirm whether you approve Option A or Option B (and provide the exact copyright holder name you want printed on `LICENSE`) before we modify any licensing files.**

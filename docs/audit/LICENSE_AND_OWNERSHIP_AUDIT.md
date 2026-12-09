@@ -7,7 +7,7 @@
 
 ## 1. Current Repository License Status
 
-- Root [LICENSE](file:///c:/Users/tarun.dixit/Downloads/Construction-PPE-Detection/LICENSE) currently states:
+- Root [LICENSE](../../LICENSE) currently states:
   > `MIT License`  
   > `Copyright (c) 2025 Ansari Majid Ali`
 - As verified in [IMPLEMENTATION_PROVENANCE.md](IMPLEMENTATION_PROVENANCE.md), `33` files remain adapted derivatives of the MIT-licensed upstream codebase and `Visuals/*`, `Model/ppe.pt`, `test_assets/*`, `webcam.py`, and baseline tests remain directly inherited under that MIT grant.

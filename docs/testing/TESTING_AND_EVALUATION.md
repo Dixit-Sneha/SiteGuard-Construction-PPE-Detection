@@ -65,7 +65,7 @@ Command executed on workspace demo footage (`Visuals/ppe-detection-demo.mp4`, `2
 
 ## 4. Temporal Smoother Simulation Ablation (Measured)
 
-Using the deterministic RNG simulation in [scripts/benchmark.py](file:///c:/Users/tarun.dixit/Downloads/Construction-PPE-Detection/scripts/benchmark.py#L66-L93) (`100` frames, seed `42`, compliant worker wearing PPE with simulated `15%` detector false-negative frame drop rate):
+Using the deterministic RNG simulation in [scripts/benchmark.py](../../scripts/benchmark.py#L66-L93) (`100` frames, seed `42`, compliant worker wearing PPE with simulated `15%` detector false-negative frame drop rate):
 - **Raw frame-by-frame evaluation**: `16` false violation frames emitted.
 - **15-frame `PPEStatusSmoother` majority-vote window**: **`0` false violation frames** (**`100.0%` false-alarm reduction under simulated `15%` random dropout**).
 - *Honest Boundary*: This measures suppression of random intermittent frame-drop noise on synthetic tracks; it does not replace real-world precision/recall measurement against a human-annotated multi-site video dataset.

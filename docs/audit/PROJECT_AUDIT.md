@@ -3,7 +3,7 @@
 **Project:** SiteGuard — AI-Based Construction Site PPE Compliance and Spatial Safety Monitoring  
 **Version Audited:** `3.0.0`  
 **Audit Date:** 2026-12-06  
-**Workspace Root:** [c:/Users/tarun.dixit/Downloads/Construction-PPE-Detection](file:///c:/Users/tarun.dixit/Downloads/Construction-PPE-Detection)
+**Workspace Root:** [<repo-root>](file:///<repo-root>)
 
 ---
 
@@ -28,7 +28,7 @@ A line-by-line inspection of the workspace establishes that the project has evol
 | **Frontend Console** (`app/static/index.html`, `app.js`, `style.css`, `login.html`) | Fully implemented | `node --check`, DOM uniqueness check, `test_security_hardening.py` | Unified `#camera-select` selector, onboarding/edit modal, fleet grid thumbnails (`/snapshot`), danger-zone polygon canvas, Chart.js analytics, CSV/PDF triggers. Full live browser E2E click-through for multi-camera modal awaits manual/Playwright test with admin login. |
 | **Database & Schema** (`app/db/models.py`, `app/db/session.py`) | Partially modernized (SQLite-safe) | Live SQLite boot (`ppe_detection.db`), tests | Additive `_add_missing_columns` migration runs on startup. Alembic is installed in `requirements/base.txt` (`alembic>=1.13.0`), **but no `alembic/` migrations directory exists**. |
 | **Alerting** (`app/alerts/*`) | Implemented with external runtime dependency | `test_alert_dispatcher.py`, live logs | DB alerts work reliably; `EmailHandler` logs `Unexpected EOF received` if `SENDER_EMAIL` is set in `.env` without valid SMTP relay/credentials. |
-| **Deployment & Dependencies** (`docker/*`, `.github/*`) | Implemented | `bandit` (`0` issues), `pip-audit` (`0` CVEs) | `docker-compose.yml` uses Postgres + non-root container (`appuser`); root [requirements.txt](file:///c:/Users/tarun.dixit/Downloads/Construction-PPE-Detection/requirements.txt) and [yolo_env.yml](file:///c:/Users/tarun.dixit/Downloads/Construction-PPE-Detection/yolo_env.yml) are legacy upstream manifests alongside modular `requirements/{base,dev,prod}.txt`. |
+| **Deployment & Dependencies** (`docker/*`, `.github/*`) | Implemented | `bandit` (`0` issues), `pip-audit` (`0` CVEs) | `docker-compose.yml` uses Postgres + non-root container (`appuser`); root [requirements.txt](../../requirements.txt) and [yolo_env.yml](../../yolo_env.yml) are legacy upstream manifests alongside modular `requirements/{base,dev,prod}.txt`. |
 
 ---
 
@@ -41,8 +41,8 @@ A line-by-line inspection of the workspace establishes that the project has evol
 
 ### Gaps, Unused Artifacts & Weaknesses Found
 1. **Unused Legacy Root Artifacts**:
-   - [webcam.py](file:///c:/Users/tarun.dixit/Downloads/Construction-PPE-Detection/webcam.py) (standalone 183-line script superseded by `app/`)
-   - [yolo_env.yml](file:///c:/Users/tarun.dixit/Downloads/Construction-PPE-Detection/yolo_env.yml) and root [requirements.txt](file:///c:/Users/tarun.dixit/Downloads/Construction-PPE-Detection/requirements.txt) (superseded by `requirements/base.txt`, `dev.txt`, `prod.txt`, yet root `requirements.txt` could confuse graders vs `requirements/base.txt`).
+   - [webcam.py](../../webcam.py) (standalone 183-line script superseded by `app/`)
+   - [yolo_env.yml](../../yolo_env.yml) and root [requirements.txt](../../requirements.txt) (superseded by `requirements/base.txt`, `dev.txt`, `prod.txt`, yet root `requirements.txt` could confuse graders vs `requirements/base.txt`).
    - `.qodo/` empty folder remnant (`agents/`, `workflows/`).
 2. **Missing Formal Migration History**: `alembic` is declared in `requirements/base.txt`, and `docker/Dockerfile` copies `alembic.ini*`, yet schema evolution relies solely on additive SQLite/Postgres `ALTER TABLE` statements in `app/db/session.py`.
 3. **Unproven Real-World Detection Accuracy**: Precision/recall/mAP on `Model/ppe.pt` depend on the pre-existing upstream weights (`roboflow` dataset); no held-out site validation set with ground-truth PPE labels exists inside the workspace to compute mAP@50 locally.

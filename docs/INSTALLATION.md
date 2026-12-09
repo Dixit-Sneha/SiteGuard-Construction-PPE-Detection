@@ -14,7 +14,7 @@
 
 ### Windows (PowerShell)
 ```powershell
-git clone https://github.com/Dixit-Sneha/Construction-PPE-Detection.git
+git clone https://github.com/Dixit-Sneha/SiteGuard-Construction-PPE-Detection.git
 cd Construction-PPE-Detection
 
 python -m venv .venv
@@ -28,7 +28,7 @@ Copy-Item .env.example .env
 
 ### Linux / macOS
 ```bash
-git clone https://github.com/Dixit-Sneha/Construction-PPE-Detection.git
+git clone https://github.com/Dixit-Sneha/SiteGuard-Construction-PPE-Detection.git
 cd Construction-PPE-Detection
 
 python3 -m venv .venv

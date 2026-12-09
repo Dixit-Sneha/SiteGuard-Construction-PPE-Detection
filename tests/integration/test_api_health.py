@@ -1,7 +1,5 @@
 from __future__ import annotations
 
-import pytest
-
 
 async def test_health_ok(test_client):
     r = await test_client.get("/api/v1/health")

@@ -6,7 +6,7 @@ Thank you for contributing to **SiteGuard**. For general code of conduct standar
 
 ## 1. Contribution Workflow
 
-1. **Fork** the repository on GitHub (`https://github.com/Dixit-Sneha/Construction-PPE-Detection`).
+1. **Fork** the repository on GitHub (`https://github.com/Dixit-Sneha/SiteGuard-Construction-PPE-Detection`).
 2. **Clone** your fork locally and create a focused branch:
    ```bash
    git checkout -b feat/your-feature-name

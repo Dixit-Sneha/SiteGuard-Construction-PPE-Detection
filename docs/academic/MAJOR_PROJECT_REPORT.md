@@ -72,10 +72,10 @@ FastAPI Gateway + SecurityHeadersMiddleware
 5. **Temporal Confirmation**: 15-frame majority vote + per-track/rule `VIOLATION_PERSIST_SECONDS=10` and `ALERT_COOLDOWN_SECONDS=10`.
 
 ## 12. Implementation Highlights
-Covers [security.py](file:///c:/Users/tarun.dixit/Downloads/Construction-PPE-Detection/app/core/security.py), [crypto.py](file:///c:/Users/tarun.dixit/Downloads/Construction-PPE-Detection/app/core/crypto.py), [url_validator.py](file:///c:/Users/tarun.dixit/Downloads/Construction-PPE-Detection/app/core/url_validator.py), [manager.py](file:///c:/Users/tarun.dixit/Downloads/Construction-PPE-Detection/app/camera/manager.py), [cameras.py](file:///c:/Users/tarun.dixit/Downloads/Construction-PPE-Detection/app/api/routes/cameras.py), and [app.js](file:///c:/Users/tarun.dixit/Downloads/Construction-PPE-Detection/app/static/app.js).
+Covers [security.py](../../app/core/security.py), [crypto.py](../../app/core/crypto.py), [url_validator.py](../../app/core/url_validator.py), [manager.py](../../app/camera/manager.py), [cameras.py](../../app/api/routes/cameras.py), and [app.js](../../app/static/app.js).
 
 ## 13. Database Design
-Six normalized relational tables in [models.py](file:///c:/Users/tarun.dixit/Downloads/Construction-PPE-Detection/app/db/models.py):
+Six normalized relational tables in [models.py](../../app/db/models.py):
 - `users` (`id`, `username`, `password_hash`, `role`, `is_active`, `allowed_camera_ids`, `created_at`)
 - `revoked_tokens` (`jti`, `username`, `expires_at`, `revoked_at`)
 - `cameras` (`id`, `name`, `location`, `source_type`, `source_uri`, `is_demo`, `enabled`, `is_active`, `operational_status`, `last_error`, `last_connected_at`, `timeout_seconds`, `encrypted_credentials`, `metadata_json`, `owner_id`, `created_at`, `updated_at`)

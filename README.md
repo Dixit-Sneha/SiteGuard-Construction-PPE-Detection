@@ -121,7 +121,7 @@ See the detailed breakdown in [docs/PROJECT_STRUCTURE.md](docs/PROJECT_STRUCTURE
 
 ### Local Setup (Windows PowerShell)
 ```powershell
-git clone https://github.com/Dixit-Sneha/Construction-PPE-Detection.git
+git clone https://github.com/Dixit-Sneha/SiteGuard-Construction-PPE-Detection.git
 cd Construction-PPE-Detection
 
 python -m venv .venv

@@ -58,7 +58,7 @@ A full recursive inspection was performed across:
 
 - **Branch**: `main`
 - **Remotes**:
-  - `origin`: `https://github.com/Dixit-Sneha/Construction-PPE-Detection.git`
+  - `origin`: `https://github.com/Dixit-Sneha/SiteGuard-Construction-PPE-Detection.git`
   - `upstream`: `https://github.com/Ansarimajid/Construction-PPE-Detection.git`
 - **Historical Commits**:
   - Upstream commits (`534db65` through `2dedf6e`) include author names/emails (`Ansari Majid Ali`, `Ansarimajid`, `ansmajidali@gmail.com`, `taznoboys@gmail.com`) and commit `106cde5` (`Update With Mail Alert` touching `.env`).

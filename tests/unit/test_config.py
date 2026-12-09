@@ -1,9 +1,5 @@
 from __future__ import annotations
 
-import os
-
-import pytest
-
 from app.core.config import Settings
 
 
@@ -21,7 +17,7 @@ def test_env_override(monkeypatch):
     monkeypatch.setenv("ALERT_COOLDOWN_SECONDS", "30")
     s = Settings()
     assert s.APP_ENV == "prod"
-    assert s.DETECTION_CONFIDENCE == pytest.approx(0.7)
+    assert abs(s.DETECTION_CONFIDENCE - 0.7) < 1e-9
     assert s.ALERT_COOLDOWN_SECONDS == 30
 
 

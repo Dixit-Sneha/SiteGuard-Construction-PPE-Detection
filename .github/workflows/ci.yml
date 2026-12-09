@@ -11,7 +11,7 @@ permissions:
 
 jobs:
   test:
-    name: Tests & Security Scans
+    name: Lint, Tests & Security Scans
     runs-on: ubuntu-latest
     env:
       APP_ENV: dev
@@ -26,6 +26,8 @@ jobs:
           cache: pip
       - name: Install dependencies
         run: pip install -r requirements/dev.txt bandit pip-audit
+      - name: Lint with Ruff
+        run: ruff check app/ scripts/ tests/
       - name: Run tests
         run: pytest tests/ --cov=app --cov-report=xml -q
       - name: Run Bandit SAST

@@ -143,8 +143,6 @@ def create_app() -> FastAPI:
     @app.exception_handler(Exception)
     async def safe_unhandled_exception_handler(_request: Request, exc: Exception):
         logger.exception("Unhandled error during request: %s", type(exc).__name__)
-        if settings.APP_ENV == "prod":
-            return JSONResponse(status_code=500, content={"detail": "Internal server error"})
         return JSONResponse(status_code=500, content={"detail": "Internal server error"})
 
     from app.api.routes.analytics import router as analytics_router

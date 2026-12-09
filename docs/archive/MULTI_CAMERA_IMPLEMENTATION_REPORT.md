@@ -9,19 +9,19 @@
 ## 1. Files Added & Modified
 
 ### Added Files
-- [app/core/crypto.py](file:///c:/Users/tarun.dixit/Downloads/Construction-PPE-Detection/app/core/crypto.py) — Authenticated credential encryption (`enc:v1:` HKDF-SHA256 + CTR-PRF + HMAC-SHA256) and RTSP credential splitting/injection/display masking.
-- [tests/unit/test_multi_camera_unit.py](file:///c:/Users/tarun.dixit/Downloads/Construction-PPE-Detection/tests/unit/test_multi_camera_unit.py) — Unit tests for encryption/tamper checks, RTSP masking, SSRF policies, bounded multi-camera lifecycle isolation, and reconnect backoff/offline transition.
-- [tests/integration/test_multi_camera_api.py](file:///c:/Users/tarun.dixit/Downloads/Construction-PPE-Detection/tests/integration/test_multi_camera_api.py) — API integration tests for camera CRUD, encrypted DB storage, duplicate rejection, SSRF + rate-limited probes, upload-video registration + deletion cleanup, snapshot/stream auth, analytics filtering, historical null `camera_id`, and demo feed preservation.
-- [docs/MULTI_CAMERA_SYSTEM.md](file:///c:/Users/tarun.dixit/Downloads/Construction-PPE-Detection/docs/MULTI_CAMERA_SYSTEM.md) & [docs/MULTI_CAMERA_IMPLEMENTATION_REPORT.md](file:///c:/Users/tarun.dixit/Downloads/Construction-PPE-Detection/docs/MULTI_CAMERA_IMPLEMENTATION_REPORT.md)
+- [app/core/crypto.py](../../app/core/crypto.py) — Authenticated credential encryption (`enc:v1:` HKDF-SHA256 + CTR-PRF + HMAC-SHA256) and RTSP credential splitting/injection/display masking.
+- [tests/unit/test_multi_camera_unit.py](../../tests/unit/test_multi_camera_unit.py) — Unit tests for encryption/tamper checks, RTSP masking, SSRF policies, bounded multi-camera lifecycle isolation, and reconnect backoff/offline transition.
+- [tests/integration/test_multi_camera_api.py](../../tests/integration/test_multi_camera_api.py) — API integration tests for camera CRUD, encrypted DB storage, duplicate rejection, SSRF + rate-limited probes, upload-video registration + deletion cleanup, snapshot/stream auth, analytics filtering, historical null `camera_id`, and demo feed preservation.
+- [docs/MULTI_CAMERA_SYSTEM.md](../MULTI_CAMERA_SYSTEM.md) & [docs/MULTI_CAMERA_IMPLEMENTATION_REPORT.md](../MULTI_CAMERA_IMPLEMENTATION_REPORT.md)
 
 ### Modified Files
-- [app/core/config.py](file:///c:/Users/tarun.dixit/Downloads/Construction-PPE-Detection/app/core/config.py) & [.env.example](file:///c:/Users/tarun.dixit/Downloads/Construction-PPE-Detection/.env.example)
-- [app/core/url_validator.py](file:///c:/Users/tarun.dixit/Downloads/Construction-PPE-Detection/app/core/url_validator.py) & [app/core/upload_validator.py](file:///c:/Users/tarun.dixit/Downloads/Construction-PPE-Detection/app/core/upload_validator.py)
-- [app/camera/source.py](file:///c:/Users/tarun.dixit/Downloads/Construction-PPE-Detection/app/camera/source.py), [app/camera/rtsp_source.py](file:///c:/Users/tarun.dixit/Downloads/Construction-PPE-Detection/app/camera/rtsp_source.py), [app/camera/webcam_source.py](file:///c:/Users/tarun.dixit/Downloads/Construction-PPE-Detection/app/camera/webcam_source.py), [app/camera/file_source.py](file:///c:/Users/tarun.dixit/Downloads/Construction-PPE-Detection/app/camera/file_source.py), [app/camera/manager.py](file:///c:/Users/tarun.dixit/Downloads/Construction-PPE-Detection/app/camera/manager.py)
-- [app/db/models.py](file:///c:/Users/tarun.dixit/Downloads/Construction-PPE-Detection/app/db/models.py) & [app/db/session.py](file:///c:/Users/tarun.dixit/Downloads/Construction-PPE-Detection/app/db/session.py)
-- [app/schemas/camera.py](file:///c:/Users/tarun.dixit/Downloads/Construction-PPE-Detection/app/schemas/camera.py) & [app/schemas/violation.py](file:///c:/Users/tarun.dixit/Downloads/Construction-PPE-Detection/app/schemas/violation.py)
-- [app/api/routes/cameras.py](file:///c:/Users/tarun.dixit/Downloads/Construction-PPE-Detection/app/api/routes/cameras.py), [app/api/routes/stream.py](file:///c:/Users/tarun.dixit/Downloads/Construction-PPE-Detection/app/api/routes/stream.py), [app/api/routes/inference.py](file:///c:/Users/tarun.dixit/Downloads/Construction-PPE-Detection/app/api/routes/inference.py), [app/api/routes/analytics.py](file:///c:/Users/tarun.dixit/Downloads/Construction-PPE-Detection/app/api/routes/analytics.py), [app/api/routes/violations.py](file:///c:/Users/tarun.dixit/Downloads/Construction-PPE-Detection/app/api/routes/violations.py), [app/core/report_generator.py](file:///c:/Users/tarun.dixit/Downloads/Construction-PPE-Detection/app/core/report_generator.py)
-- [app/static/index.html](file:///c:/Users/tarun.dixit/Downloads/Construction-PPE-Detection/app/static/index.html), [app/static/app.js](file:///c:/Users/tarun.dixit/Downloads/Construction-PPE-Detection/app/static/app.js), [app/static/style.css](file:///c:/Users/tarun.dixit/Downloads/Construction-PPE-Detection/app/static/style.css)
+- [app/core/config.py](../../app/core/config.py) & [.env.example](../../.env.example)
+- [app/core/url_validator.py](../../app/core/url_validator.py) & [app/core/upload_validator.py](../../app/core/upload_validator.py)
+- [app/camera/source.py](../../app/camera/source.py), [app/camera/rtsp_source.py](../../app/camera/rtsp_source.py), [app/camera/webcam_source.py](../../app/camera/webcam_source.py), [app/camera/file_source.py](../../app/camera/file_source.py), [app/camera/manager.py](../../app/camera/manager.py)
+- [app/db/models.py](../../app/db/models.py) & [app/db/session.py](../../app/db/session.py)
+- [app/schemas/camera.py](../../app/schemas/camera.py) & [app/schemas/violation.py](../../app/schemas/violation.py)
+- [app/api/routes/cameras.py](../../app/api/routes/cameras.py), [app/api/routes/stream.py](../../app/api/routes/stream.py), [app/api/routes/inference.py](../../app/api/routes/inference.py), [app/api/routes/analytics.py](../../app/api/routes/analytics.py), [app/api/routes/violations.py](../../app/api/routes/violations.py), [app/core/report_generator.py](../../app/core/report_generator.py)
+- [app/static/index.html](../../app/static/index.html), [app/static/app.js](../../app/static/app.js), [app/static/style.css](../../app/static/style.css)
 
 ---
 
