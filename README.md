@@ -10,7 +10,7 @@
 [![Tests](https://img.shields.io/badge/Tests-87%20Passing-15803d)](docs/TESTING.md)
 [![License](https://img.shields.io/badge/License-Scoped%20%2B%20MIT%20Notices-d97706)](LICENSE)
 
-**Status:** Active B.Tech CSE Major Project (`v3.0.0`) · Verified Local Implementation (`87/87` tests passing)
+**Status:** Production-Hardened Release (`v3.0.0`) · Verified Local Implementation (`87/87` tests passing)
 
 ---
 
@@ -179,7 +179,7 @@ Full evaluation tables & boundaries: [docs/TESTING.md](docs/TESTING.md) · [docs
 
 - **Guides:** [Installation](docs/INSTALLATION.md) · [Configuration](docs/CONFIGURATION.md) · [User Guide](docs/USER_GUIDE.md) · [Multi-Camera System](docs/MULTI_CAMERA_SYSTEM.md) · [Security](docs/SECURITY.md)
 - **Technical Reference:** [Architecture](docs/ARCHITECTURE.md) · [Project Structure](docs/PROJECT_STRUCTURE.md) · [API Reference](docs/API_REFERENCE.md) · [Detection Pipeline](docs/DETECTION_PIPELINE.md) · [Detection Classes](docs/DETECTION_CLASSES.md) · [GitHub Metadata](docs/GITHUB_METADATA.md)
-- **Governance & Academic:** [Research](docs/RESEARCH.md) · [Limitations](docs/LIMITATIONS.md) · [Roadmap](docs/ROADMAP.md) · [Licensing](docs/LICENSING.md) · [Major Project Report](docs/academic/MAJOR_PROJECT_REPORT.md) · [Viva Preparation](docs/academic/VIVA_PREPARATION.md)
+- **Technical Report & Governance:** [Technical Report](docs/REPORT.md) · [Limitations](docs/LIMITATIONS.md) · [Roadmap](docs/ROADMAP.md) · [Licensing](docs/LICENSING.md)
 
 ---
 

@@ -53,7 +53,7 @@ Construction-PPE-Detection/
 │   ├── schemas/                     # Pydantic v2 request/response schemas (alert, camera, violation, zone)
 │   └── static/                      # Enterprise web console (login.html, index.html, app.js, style.css)
 ├── docker/                          # Production & development Dockerfiles (non-root appuser)
-├── docs/                            # Technical, security, testing, audit, research & academic docs
+├── docs/                            # Technical, security, testing, audit & reporting docs
 ├── legacy/                          # Archived baseline reference scripts (webcam.py, yolo_env.yml, old reqs)
 ├── Model/                           # Weights: ppe.pt (PyTorch), ppe.onnx, yolo11n-pose.onnx
 ├── requirements/                    # Split manifests: base.txt, dev.txt, prod.txt
